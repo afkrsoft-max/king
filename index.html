@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Kanj Accounts — official Android application information.">
+<title>Kanj Accounts | Android</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--ink:#f3f5ff;--muted:#acb7d0;--line:#29334c;--violet:#a799ff;--cyan:#66e5da;--panel:#131c31}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.7;overflow-x:hidden}body:before{content:"";position:absolute;inset:0 0 auto;height:760px;pointer-events:none;background:radial-gradient(ellipse at 77% 24%,#27316880,transparent 48%),radial-gradient(ellipse at 12% 44%,#124e5740,transparent 42%);z-index:-1}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:5px}.wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}.top{border-bottom:1px solid var(--line);background:#0b1020b3}.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px}.brand{display:inline-flex;align-items:center;gap:12px;direction:ltr;font-weight:760;letter-spacing:-.045em;font-size:22px;white-space:nowrap}.logo{width:42px;height:42px;flex:none;filter:drop-shadow(0 0 12px #8b78ff55)}nav{display:flex;align-items:center;gap:25px;font-size:15px;color:var(--muted)}nav a:hover,.foot a:hover{color:var(--cyan)}.lang{border:1px solid var(--line);background:#161e32;color:var(--ink);border-radius:12px;padding:7px 14px;font-size:14px}.hero{display:grid;grid-template-columns:1fr 1.04fr;gap:28px;align-items:center;padding-block:76px 70px;min-height:570px}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #3a4266;border-radius:99px;background:#1a2340;padding:5px 13px;font-size:13px;font-weight:650;color:#d3caff}.eyebrow svg{width:15px;height:15px}.hero h1{font-size:clamp(44px,6.2vw,84px);line-height:1.07;letter-spacing:-.065em;margin:22px 0 18px;direction:ltr;text-align:start;font-weight:820}.hero h1 span{background:linear-gradient(110deg,#c0afff 5%,#8dafff 55%,#66e5da 100%);color:transparent;background-clip:text;-webkit-background-clip:text}.intro{font-size:clamp(17px,1.7vw,21px);color:var(--muted);max-width:530px;margin:0 0 27px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:13px;font-weight:700;font-size:15px;min-height:48px}.primary{background:linear-gradient(110deg,#b7a5ff,#8eb7ff);color:#10172d;box-shadow:0 6px 24px #8475ff30}.primary:hover{filter:brightness(1.1)}.secondary{border:1px solid #394662;background:#162037;color:var(--ink)}.secondary:hover{border-color:var(--violet)}
+.art{width:100%;position:relative;isolation:isolate}.art svg{display:block;width:100%;height:auto;overflow:visible}.section{border-top:1px solid var(--line);padding-block:54px 60px}.section-label{font-size:13px;color:var(--cyan);font-weight:700;letter-spacing:.06em}.section h2{font-size:clamp(26px,3vw,40px);line-height:1.3;margin:8px 0 12px;letter-spacing:-.025em}.section p{color:var(--muted);max-width:740px;margin:0}.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}.tile{border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#17223a,#11182a);padding:24px;display:flex;gap:16px;align-items:flex-start}.tile-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;border:1px solid #485478;background:#222d4a;border-radius:13px;color:var(--violet)}.tile-icon svg{width:23px;height:23px}.tile h3{font-size:19px;line-height:1.4;margin:0 0 5px}.tile p{font-size:15px}.foot{border-top:1px solid var(--line);color:var(--muted)}.foot-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-block:23px;font-size:14px}.foot a{text-decoration:underline;text-underline-offset:4px}.skip{position:absolute;top:-100px;background:var(--ink);color:var(--bg);padding:8px;z-index:10}.skip:focus{top:8px}
+@media(min-width:900px){.hero-copy{padding-inline-end:10px}}
+@media(max-width:800px){.wrap{width:calc(100% - 36px)}.hero{grid-template-columns:1fr;gap:14px;padding-block:40px 35px}.hero-copy{max-width:600px}.art{max-width:510px;margin-inline:auto}.hero h1{font-size:clamp(44px,10vw,70px)}.bar{min-height:68px;flex-wrap:wrap;padding-block:12px;gap:10px}nav{gap:14px}.section{padding-block:35px}.info{grid-template-columns:1fr}.brand{font-size:19px}.logo{width:36px;height:36px}}
+@media(max-width:520px){nav .nav-link{display:none}.tile{padding:18px}.actions>*{flex:1}.foot-inner{align-items:flex-start}.hero h1{letter-spacing:-.06em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-ar="تجاوز إلى المحتوى" data-en="Skip to content">تجاوز إلى المحتوى</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#main" aria-label="Kanj Accounts">
+<svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x2="1" y2="1"><stop stop-color="#bda9ff"/><stop offset="1" stop-color="#6ae5df"/></linearGradient></defs><rect x="1" y="1" width="46" height="46" rx="14" fill="url(#lg)"/><path d="M15 12v24m17-24L16 25m8-7 11 18" fill="none" stroke="#11182c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Kanj Accounts</span></a>
+<nav aria-label="Navigation"><a class="nav-link" href="#about" data-ar="عن التطبيق" data-en="About">عن التطبيق</a><a class="nav-link" href="privacy.html" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a><button class="lang" type="button" id="language" aria-label="Switch to English">English</button></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="title">
+<div class="hero-copy">
+<div class="eyebrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg><span data-ar="تطبيق أندرويد" data-en="Android application">تطبيق أندرويد</span></div>
+<h1 id="title" dir="ltr">Kanj <span>Accounts</span></h1>
+<p class="intro" data-ar="الصفحة الرسمية لتطبيق Kanj Accounts. تعرّف على التطبيق واطّلع على معلومات الخصوصية من مكان واحد." data-en="The official information page for Kanj Accounts. Explore the application and find its privacy information in one place.">الصفحة الرسمية لتطبيق Kanj Accounts. تعرّف على التطبيق واطّلع على معلومات الخصوصية من مكان واحد.</p>
+<div class="actions"><a class="primary" href="#about" data-ar="تعرّف على التطبيق" data-en="About the app">تعرّف على التطبيق</a><a class="secondary" href="privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a></div>
+</div>
+<div class="art" aria-hidden="true" dir="ltr">
+<svg viewBox="0 0 560 490" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="halo"><stop stop-color="#6d68e5" stop-opacity=".45"/><stop offset=".65" stop-color="#4e59b7" stop-opacity=".12"/><stop offset="1" stop-color="#4e59b7" stop-opacity="0"/></radialGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#34436b"/><stop offset=".55" stop-color="#1b2847"/><stop offset="1" stop-color="#182039"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#b8a9ff"/><stop offset=".5" stop-color="#6576ba"/><stop offset="1" stop-color="#61d9d2"/></linearGradient>
+<linearGradient id="gem" x2="1" y2="1"><stop stop-color="#cfb8ff"/><stop offset=".55" stop-color="#94abff"/><stop offset="1" stop-color="#64e0d6"/></linearGradient>
+<filter id="shadow" x="-30%" y="-40%" width="170%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9bafff" opacity=".32"/></pattern>
+</defs>
+<ellipse cx="284" cy="243" rx="274" ry="240" fill="url(#halo)"/>
+<circle cx="280" cy="242" r="199" fill="url(#dots)" opacity=".55"/>
+<g fill="none" stroke="#7283d2" stroke-opacity=".34"><ellipse cx="280" cy="245" rx="234" ry="91" transform="rotate(-28 280 245)"/><ellipse cx="280" cy="245" rx="231" ry="120" transform="rotate(32 280 245)"/><circle cx="280" cy="245" r="170" stroke-dasharray="3 7"/></g>
+<g fill="#9eacff"><circle cx="82" cy="177" r="4"/><circle cx="453" cy="111" r="3"/><circle cx="488" cy="307" r="4"/></g>
+<circle cx="131" cy="364" r="4" fill="#6ce0d5"/>
+<g transform="rotate(9 300 250)"><rect x="133" y="133" width="318" height="220" rx="25" fill="#243455" stroke="#6579b9" stroke-width="1.4"/></g>
+<g transform="rotate(-7 270 245)">
+<rect x="102" y="151" width="339" height="220" rx="26" fill="#050919" opacity=".8" filter="url(#shadow)"/>
+<rect x="102" y="137" width="339" height="220" rx="26" fill="url(#card)" stroke="url(#rim)" stroke-width="2"/>
+<path d="M120 153h300" stroke="#c5caff" opacity=".17"/>
+<rect x="125" y="159" width="34" height="34" rx="10" fill="url(#gem)"/>
+<path d="M136 167v18m13-18-12 10m6-6 8 14" stroke="#17213c" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<rect x="170" y="168" width="82" height="7" rx="3.5" fill="#c9d4ff" opacity=".8"/>
+<rect x="170" y="181" width="50" height="5" rx="2.5" fill="#889ac8" opacity=".65"/>
+<path d="M126 210h289" stroke="#a4b4f0" stroke-opacity=".22"/>
+<circle cx="162" cy="257" r="29" fill="#485580"/>
+<circle cx="162" cy="249" r="9" fill="#bdcaff"/>
+<path d="M145 274c2-15 32-15 34 0" fill="#bdcaff"/>
+<rect x="207" y="239" width="108" height="9" rx="4.5" fill="#d9e1ff"/>
+<rect x="207" y="257" width="76" height="6" rx="3" fill="#96a8d5"/>
+<rect x="207" y="270" width="55" height="5" rx="2.5" fill="#7689b6"/>
+<rect x="349" y="239" width="50" height="48" rx="14" fill="#243f51" stroke="#57b7af"/>
+<path d="m361 263 8 8 18-20" fill="none" stroke="#78ebdc" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M126 310h289" stroke="#a4b4f0" stroke-opacity=".2"/>
+<rect x="126" y="327" width="72" height="5" rx="2.5" fill="#879ac8"/>
+<circle cx="402" cy="330" r="4" fill="#6ce0d5"/>
+</g>
+<g transform="translate(443 154) rotate(12)"><rect width="59" height="59" rx="18" fill="#1d2b48" stroke="#8498e4"/><path d="M18 28v-5a11 11 0 0 1 22 0v5" fill="none" stroke="#bdb7ff" stroke-width="3.5"/><rect x="15" y="26" width="28" height="22" rx="6" fill="url(#gem)"/><circle cx="29" cy="36" r="3" fill="#1d2b48"/></g>
+<path d="M87 267v16m-8-8h16M367 69v12m-6-6h12" stroke="#b7baff" stroke-width="2" stroke-linecap="round"/>
+</svg>
+</div>
+</section>
+<section class="section" id="about"><div class="wrap">
+<div class="section-label" data-ar="معلومات التطبيق" data-en="APP INFORMATION">معلومات التطبيق</div>
+<h2 data-ar="عن Kanj Accounts" data-en="About Kanj Accounts">عن Kanj Accounts</h2>
+<p data-ar="Kanj Accounts تطبيق لنظام أندرويد. تُستخدم هذه الصفحة لتوفير معلومات عامة عن التطبيق والوصول إلى سياسة الخصوصية." data-en="Kanj Accounts is an Android application. This page provides general application information and access to its privacy policy.">Kanj Accounts تطبيق لنظام أندرويد. تُستخدم هذه الصفحة لتوفير معلومات عامة عن التطبيق والوصول إلى سياسة الخصوصية.</p>
+<div class="info">
+<div class="tile"><div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div><div><h3 data-ar="المنصة" data-en="Platform">المنصة</h3><p data-ar="تطبيق للأجهزة التي تعمل بنظام Android." data-en="An application for Android devices.">تطبيق للأجهزة التي تعمل بنظام Android.</p></div></div>
+<div class="tile"><div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2 3 6v6c0 5 5 9 9 10 4-1 9-5 9-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><div><h3><a href="privacy.html" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a></h3><p data-ar="اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع بياناتك." data-en="Read the privacy policy to learn how your information is handled.">اقرأ سياسة الخصوصية لمعرفة كيفية التعامل مع بياناتك.</p></div></div>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap foot-inner"><span dir="ltr">Kanj Accounts</span><a href="privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</a></div></footer>
+<script>
+const languageButton=document.getElementById('language');
+let language='ar';
+languageButton.addEventListener('click',()=>{
+ language=language==='ar'?'en':'ar';
+ document.documentElement.lang=language;
+ document.documentElement.dir=language==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.textContent=el.dataset[language]});
+ languageButton.textContent=language==='ar'?'English':'العربية';
+ languageButton.setAttribute('aria-label',language==='ar'?'Switch to English':'التبديل إلى العربية');
+});
+</script>
+</body></html>
